@@ -1,0 +1,10 @@
+node_modules
+.pnpm-store
+pnpm-lock.yaml
+.next
+dist
+build
+out
+coverage
+playwright-report
+test-results
