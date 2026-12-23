@@ -1,10 +1,20 @@
+# Dependencies
 node_modules
 .pnpm-store
+
+# Lockfiles
 pnpm-lock.yaml
+
+# Build outputs
 .next
 dist
 build
 out
+
+# Testing
 coverage
 playwright-report
 test-results
+
+# Generated files
+**/next-env.d.ts
